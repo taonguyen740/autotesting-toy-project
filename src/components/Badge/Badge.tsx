@@ -1,6 +1,5 @@
-import React from 'react';
 import styles from './Badge.module.css';
-import { Priority, TaskStatus } from '@/lib/types';
+import type { Priority, TaskStatus } from '@/lib/types';
 
 interface BadgeProps {
   type: 'priority' | 'status';
@@ -8,7 +7,7 @@ interface BadgeProps {
   'data-testid'?: string;
 }
 
-export function Badge({ type, value, 'data-testid': testId }: BadgeProps) {
+export function Badge({ value, 'data-testid': testId }: BadgeProps) {
   const badgeClass = [
     styles.badge,
     styles[value]

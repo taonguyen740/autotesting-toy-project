@@ -12,6 +12,8 @@ const eslintConfig = defineConfig([
     "out/**",
     "build/**",
     "next-env.d.ts",
+    // E2E Playwright test files are not React app code - skip React hooks linting
+    "e2e/**",
   ]),
 ]);
 

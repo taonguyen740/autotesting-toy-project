@@ -1,7 +1,6 @@
-import { NextRequest } from "next/server";
 import { resetStore } from "@/lib/store";
 
-export async function POST(request: NextRequest) {
+export async function POST() {
   try {
     resetStore();
     return Response.json({ success: true, message: "Store reset successfully" }, { status: 200 });
