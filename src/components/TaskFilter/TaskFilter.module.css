@@ -1,0 +1,39 @@
+.filterBar {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  width: 100%;
+}
+
+@media (min-width: 640px) {
+  .filterBar {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
+
+.searchWrapper {
+  flex: 1;
+  max-width: 400px;
+}
+
+.statusFilters {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  overflow-x: auto;
+  padding-bottom: 0.25rem;
+}
+
+@media (min-width: 640px) {
+  .statusFilters {
+    padding-bottom: 0;
+  }
+}
+
+.filterBtn {
+  font-size: 0.875rem;
+  white-space: nowrap;
+  padding: 0.4rem 0.8rem !important;
+}
